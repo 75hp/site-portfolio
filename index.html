@@ -1,91 +1,92 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nathan Canella - Réseaux, systèmes et cybersécurité</title>
-<meta name="description" content="Portfolio de Nathan Canella, étudiant en réseaux, systèmes et cybersécurité.">
-<link rel="stylesheet" href="css/style.css?v=7">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nathan Canella - Réseaux, systèmes et cybersécurité</title>
+  <meta name="description" content="Portfolio de Nathan Canella, étudiant en réseaux, systèmes et cybersécurité.">
+  <link rel="stylesheet" href="css/style.css?v=8">
 </head>
 <body>
-<div class="wrap">
+  <div class="wrap">
 
-<div class="top">
-  <div class="topbar">
-    <span>nathan@portfolio:~$</span>
-    <div class="controls">
-      <button id="lang" type="button" aria-label="Switch to English">[ EN ]</button>
-      <button id="mode" type="button" aria-pressed="false">[ mode sombre ]</button>
+    <div class="top">
+      <div class="topbar">
+        <span>nathan@portfolio:~$</span>
+        <div class="controls">
+          <button id="lang" type="button" aria-label="Switch to English">[ EN ]</button>
+          <button id="mode" type="button" aria-pressed="false">[ mode sombre ]</button>
+        </div>
+      </div>
+      <nav>
+        <a href="#apropos" data-i18n="nav_about">[à propos]</a>
+        <a href="#projets" data-i18n="nav_projects">[projets]</a>
+        <a href="#competences" data-i18n="nav_skills">[compétences]</a>
+        <a href="#parcours" data-i18n="nav_background">[parcours]</a>
+        <a href="#contact" data-i18n="nav_contact">[contact]</a>
+      </nav>
     </div>
+    <div class="rule"></div>
+
+    <header>
+      <h1 class="sr">Nathan Canella</h1>
+      <pre class="banner" aria-hidden="true"><span class="ln">█   █   ███   █████  █   █   ███   █   █       </span><span class="ln">██  █  █   █    █    █   █  █   █  ██  █       </span><span class="ln">█ █ █  █████    █    █████  █████  █ █ █       </span><span class="ln">█  ██  █   █    █    █   █  █   █  █  ██       </span><span class="ln">█   █  █   █    █    █   █  █   █  █   █       </span><span class="ln">                                               </span><span class="ln"> ████   ███   █   █  █████  █      █       ███ </span><span class="ln">█      █   █  ██  █  █      █      █      █   █</span><span class="ln">█      █████  █ █ █  ████   █      █      █████</span><span class="ln">█      █   █  █  ██  █      █      █      █   █</span><span class="ln"> ████  █   █  █   █  █████  █████  █████  █   █</span></pre>
+      <p class="tag" id="tag" data-text="Étudiant en réseaux, systèmes et cybersécurité.">Étudiant en réseaux, systèmes et cybersécurité.</p>
+      <div class="btns">
+        <a href="assets/cv/CV-Nathan-Canella.pdf" download="CV-Nathan-Canella.pdf" data-i18n="cv_download">[ ↓ télécharger mon cv ]</a>
+      </div>
+    </header>
+
+    <main>
+      <h2 id="apropos" data-i18n="sec_about">à propos</h2>
+      <p data-i18n="about_p">Passionné d’informatique, je construis un parcours dans les métiers du numérique, entre réseaux et cybersécurité. J’aime comprendre comment les choses fonctionnent, les monter moi-même sur mon matériel, puis les mettre à l’épreuve en CTF. Je suis étudiant en BUT Réseaux et Télécommunications à l’IUT de Vitry (UPEC).</p>
+      <div class="net" id="net" aria-hidden="true">[ PC ]─────[ SW ]─────[ R1 ]─────( internet )</div>
+
+      <div class="rule rule-section"></div>
+
+      <h2 id="projets" data-i18n="sec_projects">projets</h2>
+      <p class="dir" data-i18n="dir_projects">projets/</p>
+      <ul class="tree">
+        <li><div><b data-i18n="proj1_t">Serveurs de messagerie et de vidéo</b><small data-i18n="proj1_d">Mise en place d’un serveur de messagerie et d’un serveur vidéo sur un Raspberry Pi 5.</small></div></li>
+        <li><div><b data-i18n="proj2_t">Chiffrement de Vigenère</b><small data-i18n="proj2_d">Création d’un outil de chiffrement basé sur le chiffre de Vigenère.</small></div></li>
+        <li><div><b data-i18n="proj3_t">Sensibilisation aux risques cyber</b><small data-i18n="proj3_d">Mise en place d’une campagne de sensibilisation aux risques liés à la cybersécurité.</small></div></li>
+        <li><div><b data-i18n="proj4_t">CTF « Passe ton hack d’abord »</b><small data-i18n-html="proj4_d">Concours organisé par le ComCyber : 14<sup>e</sup> sur 1 000 équipes en 2024, 6<sup>e</sup> sur 1 100 en 2025.</small></div></li>
+      </ul>
+
+      <h2 id="competences" data-i18n="sec_skills">compétences</h2>
+      <p class="dir" data-i18n="dir_skills">competences/</p>
+      <ul class="tree">
+        <li><div data-i18n-html="skill1"><b>programmation</b> : Python, C, JavaScript, Bash</div></li>
+        <li><div data-i18n-html="skill2"><b>systèmes</b> : Linux (Debian, Kali, Arch, Fedora, Ubuntu)</div></li>
+        <li><div data-i18n-html="skill3"><b>réseaux</b> : TCP/IP, DHCP, DNS, SNAT, DNAT, GNS3</div></li>
+        <li><div data-i18n-html="skill4"><b>cybersécurité</b> : Nmap, Wireshark, Exploit-DB, OSINT, hygiène numérique</div></li>
+        <li><div data-i18n-html="skill5"><b>données</b> : bases de données (DbVisualizer)</div></li>
+        <li><div data-i18n-html="skill6"><b>langues</b> : anglais C1, russe (bases)</div></li>
+      </ul>
+
+      <h2 id="parcours" data-i18n="sec_background">parcours</h2>
+      <ul class="tree hops">
+        <li><div data-i18n-html="hop1"><b>2024</b><small>CTF « Passe ton hack d’abord » : 14<sup>e</sup> sur 1 000 équipes.</small></div></li>
+        <li><div data-i18n-html="hop2"><b>2025</b><small>Même CTF : 6<sup>e</sup> sur 1 100 équipes. Baccalauréat général, mention assez bien (spécialités NSI et LLCE, option mathématiques complémentaires).</small></div></li>
+        <li><div data-i18n-html="hop3"><b>2025 - 2026</b><small>Bachelor Cybersécurité, 1<sup>re</sup> année, Epita.</small></div></li>
+        <li><div data-i18n-html="hop4"><b>aujourd’hui</b><small>BUT Réseaux et Télécommunications, IUT de Vitry (UPEC).</small></div></li>
+      </ul>
+
+      <h2 id="contact" data-i18n="sec_contact">contact</h2>
+      <p>
+        <a href="mailto:nathancanella19@gmail.com">nathancanella19@gmail.com</a><br>
+        <a href="https://www.linkedin.com/in/nathan-canella/" target="_blank" rel="noopener">linkedin</a> ·
+        <a href="https://github.com/75hp" target="_blank" rel="noopener">github</a> ·
+        <a href="assets/cv/CV-Nathan-Canella.pdf" download="CV-Nathan-Canella.pdf" data-i18n="contact_cv">cv en pdf</a>
+      </p>
+    </main>
+
+    <footer>
+      <div class="rule"></div>
+      <span>© <span id="y">2026</span> Nathan Canella</span>
+    </footer>
+
   </div>
-  <nav>
-    <a href="#apropos" data-i18n="nav_about">[à propos]</a>
-    <a href="#projets" data-i18n="nav_projects">[projets]</a>
-    <a href="#competences" data-i18n="nav_skills">[compétences]</a>
-    <a href="#parcours" data-i18n="nav_background">[parcours]</a>
-    <a href="#contact" data-i18n="nav_contact">[contact]</a>
-  </nav>
-</div>
-<div class="rule"></div>
-
-<header>
-  <h1 class="sr">Nathan Canella</h1>
-  <pre class="banner" aria-hidden="true"><span class="ln">█   █   ███   █████  █   █   ███   █   █       </span><span class="ln">██  █  █   █    █    █   █  █   █  ██  █       </span><span class="ln">█ █ █  █████    █    █████  █████  █ █ █       </span><span class="ln">█  ██  █   █    █    █   █  █   █  █  ██       </span><span class="ln">█   █  █   █    █    █   █  █   █  █   █       </span><span class="ln">                                               </span><span class="ln"> ████   ███   █   █  █████  █      █       ███ </span><span class="ln">█      █   █  ██  █  █      █      █      █   █</span><span class="ln">█      █████  █ █ █  ████   █      █      █████</span><span class="ln">█      █   █  █  ██  █      █      █      █   █</span><span class="ln"> ████  █   █  █   █  █████  █████  █████  █   █</span></pre>
-  <p class="tag" id="tag" data-text="Étudiant en réseaux, systèmes et cybersécurité.">Étudiant en réseaux, systèmes et cybersécurité.</p>
-  <div class="btns">
-    <a href="assets/cv/CV-Nathan-Canella.pdf" download="CV-Nathan-Canella.pdf" data-i18n="cv_download">[ ↓ télécharger mon cv ]</a>
-  </div>
-</header>
-
-<main>
-  <h2 id="apropos" data-i18n="sec_about">à propos</h2>
-  <p data-i18n="about_p">Passionné d’informatique, je construis un parcours dans les métiers du numérique, entre réseaux et cybersécurité. J’aime comprendre comment les choses fonctionnent, les monter moi-même sur mon matériel, puis les mettre à l’épreuve en CTF. Je suis étudiant en BUT Réseaux et Télécommunications à l’IUT de Vitry (UPEC).</p>
-  <div class="net" id="net" aria-hidden="true">[ PC ]─────[ SW ]─────[ R1 ]─────( internet )</div>
-
-  <div class="rule rule-section"></div>
-
-  <h2 id="projets" data-i18n="sec_projects">projets</h2>
-  <p class="dir" data-i18n="dir_projects">projets/</p>
-  <ul class="tree">
-    <li><div><b data-i18n="proj1_t">Serveurs de messagerie et de vidéo</b><small data-i18n="proj1_d">Mise en place d’un serveur de messagerie et d’un serveur vidéo sur un Raspberry Pi 5.</small></div></li>
-    <li><div><b data-i18n="proj2_t">Chiffrement de Vigenère</b><small data-i18n="proj2_d">Création d’un outil de chiffrement basé sur le chiffre de Vigenère.</small></div></li>
-    <li><div><b data-i18n="proj3_t">Sensibilisation aux risques cyber</b><small data-i18n="proj3_d">Mise en place d’une campagne de sensibilisation aux risques liés à la cybersécurité.</small></div></li>
-    <li><div><b data-i18n="proj4_t">CTF « Passe ton hack d’abord »</b><small data-i18n-html="proj4_d">Concours organisé par le ComCyber : 14<sup>e</sup> sur 1 000 équipes en 2024, 6<sup>e</sup> sur 1 100 en 2025.</small></div></li>
-  </ul>
-  <h2 id="competences" data-i18n="sec_skills">compétences</h2>
-  <p class="dir" data-i18n="dir_skills">competences/</p>
-  <ul class="tree">
-    <li><div data-i18n-html="skill1"><b>programmation</b> : Python, C, JavaScript, Bash</div></li>
-    <li><div data-i18n-html="skill2"><b>systèmes</b> : Linux (Debian, Kali, Arch, Fedora, Ubuntu)</div></li>
-    <li><div data-i18n-html="skill3"><b>réseaux</b> : TCP/IP, DHCP, DNS, SNAT, DNAT, GNS3</div></li>
-    <li><div data-i18n-html="skill4"><b>cybersécurité</b> : Nmap, Wireshark, Exploit-DB, OSINT, hygiène numérique</div></li>
-    <li><div data-i18n-html="skill5"><b>données</b> : bases de données (DbVisualizer)</div></li>
-    <li><div data-i18n-html="skill6"><b>langues</b> : anglais C1, russe (bases)</div></li>
-  </ul>
-
-  <h2 id="parcours" data-i18n="sec_background">parcours</h2>
-  <ul class="tree hops">
-    <li><div data-i18n-html="hop1"><b>2024</b><small>CTF « Passe ton hack d’abord » : 14<sup>e</sup> sur 1 000 équipes.</small></div></li>
-    <li><div data-i18n-html="hop2"><b>2025</b><small>Même CTF : 6<sup>e</sup> sur 1 100 équipes. Baccalauréat général, mention assez bien (spécialités NSI et LLCE, option mathématiques complémentaires).</small></div></li>
-    <li><div data-i18n-html="hop3"><b>2025 - 2026</b><small>Bachelor Cybersécurité, 1<sup>re</sup> année, Epita.</small></div></li>
-    <li><div data-i18n-html="hop4"><b>aujourd’hui</b><small>BUT Réseaux et Télécommunications, IUT de Vitry (UPEC).</small></div></li>
-  </ul>
-
-  <h2 id="contact" data-i18n="sec_contact">contact</h2>
-  <p>
-    <a href="mailto:nathancanella19@gmail.com">nathancanella19@gmail.com</a><br>
-    <a href="https://www.linkedin.com/in/nathan-canella/" target="_blank" rel="noopener">linkedin</a> ·
-    <a href="https://github.com/75hp" target="_blank" rel="noopener">github</a> ·
-    <a href="assets/cv/CV-Nathan-Canella.pdf" download="CV-Nathan-Canella.pdf" data-i18n="contact_cv">cv en pdf</a>
-  </p>
-</main>
-
-<footer>
-  <div class="rule"></div>
-  <span>© <span id="y">2026</span> Nathan Canella</span>
-</footer>
-
-</div>
-<script src="js/main.js" defer></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
