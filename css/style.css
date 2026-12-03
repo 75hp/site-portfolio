@@ -185,6 +185,18 @@ button {
   min-width: 0;
 }
 
+.hero-name {
+  display: none;
+  flex: 1 1 420px;
+  min-width: 0;
+  font: 700 clamp(42px, 15vw, 88px)/1.02 var(--mono);
+  letter-spacing: .02em;
+}
+
+.hero-name span {
+  display: block;
+}
+
 .pfp {
   flex: none;
   width: 176px;
@@ -315,6 +327,16 @@ footer {
 footer .rule {
   width: 100%;
   margin: 0;
+}
+
+@media (max-width: 600px) {
+  .hero .banner {
+    display: none;
+  }
+
+  .hero-name {
+    display: block;
+  }
 }
 
 @media (max-width: 480px) {
