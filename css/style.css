@@ -4,6 +4,7 @@
   --bg: #fff;
   --fg: #111;
   --mid: #666;
+  --grid: #e5e5e5;
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Courier New", monospace;
 }
 
@@ -11,6 +12,7 @@
   --bg: #0b0b0b;
   --fg: #f2f2f2;
   --mid: #9a9a9a;
+  --grid: #1e1e1e;
 }
 
 * {
@@ -24,7 +26,11 @@ html {
 
 body {
   margin: 0;
-  background: var(--bg);
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(to right, var(--grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+  background-size: 56px 56px;
   color: var(--fg);
   font: 14px/1.65 var(--mono);
 }
