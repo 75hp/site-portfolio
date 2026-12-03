@@ -16,8 +16,8 @@ a:hover,a:focus-visible,button:hover,button:focus-visible{background:var(--fg);c
 #lang{min-width:6ch}
 #mode{min-width:15ch}
 button{font:inherit;color:var(--fg);background:none;border:0;padding:0;cursor:pointer}
-.rule{color:var(--mid);margin:10px 0}
-.rule::after{content:"────────────────"}
+.rule{overflow:hidden;white-space:nowrap;color:var(--mid);margin:10px 0}
+.rule::after{content:"────────────────────────────────"}
 pre.banner{margin:18px 0 6px;font:clamp(7px,2.7vw,15px)/1.08 var(--mono);overflow:hidden}
 pre.banner .ln{display:block;white-space:pre}
 .sr{position:absolute;left:-9999px}
@@ -31,14 +31,14 @@ p{margin:0 0 10px;max-width:68ch}
 .net{margin:14px 0 4px;white-space:pre;overflow-x:auto;color:var(--fg)}
 .tree{list-style:none;margin:0;padding:0}
 .tree li{display:flex}
-.tree li::before{white-space:pre;flex:none;color:var(--mid);content:"> "}
+.tree li::before{white-space:pre;flex:none;color:var(--mid);content:"· "}
 .tree li>div{padding-bottom:8px;min-width:0;overflow-wrap:break-word}
 .tree li:last-child>div{padding-bottom:0}
 .tree small{display:block;color:var(--mid);font-size:inherit}
 .dir{color:var(--mid);margin:0 0 2px}
 footer{margin-top:44px;color:var(--mid);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 footer .rule{width:100%;margin:0}
-footer .rule::after{content:"────────────────"}
+footer .rule::after{content:"────────────────────────────────"}
 @media (max-width:480px){
   .wrap{padding:16px 12px 40px}
   h2{margin:28px 0 8px}
