@@ -4,6 +4,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scrollbar-gutter:stable}
 body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.65 var(--mono)}
+html.theme-anim,html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:background-color .3s ease,color .3s ease,border-color .3s ease}
 a{color:var(--fg);text-decoration:underline;text-underline-offset:3px}
 a:hover,a:focus-visible,button:hover,button:focus-visible{background:var(--fg);color:var(--bg);outline:none}
 .wrap{max-width:860px;margin:0 auto;padding:20px 16px 48px}
@@ -45,4 +46,4 @@ footer .rule{width:100%;margin:0}
   h2{margin:28px 0 8px}
   .top nav{gap:2px 8px}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}html.theme-anim,html.theme-anim *,html.theme-anim *::before,html.theme-anim *::after{transition:none}}

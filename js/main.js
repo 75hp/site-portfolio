@@ -141,8 +141,12 @@
   applyTheme(theme);
   applyLang(lang);
 
+  var themeTimer;
   modeBtn.addEventListener('click',function(){
+    root.classList.add('theme-anim');
     applyTheme(theme==='dark'?'light':'dark');
+    clearTimeout(themeTimer);
+    themeTimer=setTimeout(function(){root.classList.remove('theme-anim')},320);
     try{localStorage.setItem('theme',theme)}catch(e){}
   });
 
