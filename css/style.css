@@ -27,12 +27,22 @@ html {
 body {
   margin: 0;
   background-color: var(--bg);
+  color: var(--fg);
+  font: 14px/1.65 var(--mono);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: -20px;
+  z-index: 0;
+  pointer-events: none;
   background-image:
     linear-gradient(to right, var(--grid) 1px, transparent 1px),
     linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
-  background-size: 56px 56px;
-  color: var(--fg);
-  font: 14px/1.65 var(--mono);
+  background-size: 80px 80px;
+  transform: translate3d(var(--grid-x, 0px), var(--grid-y, 0px), 0);
+  transition: transform .12s ease-out;
 }
 
 html.theme-anim,
@@ -58,6 +68,8 @@ button:focus-visible {
 }
 
 .wrap {
+  position: relative;
+  z-index: 1;
   max-width: 860px;
   margin: 0 auto;
   padding: 20px 16px 48px;

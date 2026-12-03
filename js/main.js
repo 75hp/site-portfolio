@@ -205,6 +205,22 @@
 
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
+  if (!matchMedia('(pointer: coarse)').matches) {
+    var gridStrength = 10;
+
+    window.addEventListener('pointermove', function (event) {
+      var x = (event.clientX / window.innerWidth - 0.5) * 2 * gridStrength;
+      var y = (event.clientY / window.innerHeight - 0.5) * 2 * gridStrength;
+      root.style.setProperty('--grid-x', x.toFixed(2) + 'px');
+      root.style.setProperty('--grid-y', y.toFixed(2) + 'px');
+    }, { passive: true });
+
+    document.addEventListener('mouseleave', function () {
+      root.style.setProperty('--grid-x', '0px');
+      root.style.setProperty('--grid-y', '0px');
+    });
+  }
+
   var lines = document.querySelectorAll('.banner .ln');
   lines.forEach(function (line) {
     line.style.visibility = 'hidden';
