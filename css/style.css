@@ -33,7 +33,7 @@ p{margin:0 0 10px;max-width:68ch}
 .net{margin:14px 0 0;white-space:pre;overflow-x:auto;color:var(--fg)}
 .tree{list-style:none;margin:0;padding:0}
 .tree li{display:flex}
-.tree li::before{white-space:pre;flex:none;color:var(--mid);content:"· "}
+.tree li::before{white-space:pre;flex:none;color:var(--mid);content:"· ";font-size:1.2em;line-height:1.375}
 .tree li>div{padding-bottom:8px;min-width:0;overflow-wrap:break-word}
 .tree li:last-child>div{padding-bottom:0}
 .tree small{display:block;color:var(--mid);font-size:inherit}
