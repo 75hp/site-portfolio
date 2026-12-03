@@ -183,7 +183,7 @@ button {
 .hero-name {
   flex: 1 1 420px;
   min-width: 0;
-  max-width: 480px;
+  max-width: 360px;
   margin: 0;
 }
 
@@ -191,7 +191,12 @@ button {
   display: block;
   width: 100%;
   height: auto;
+  color: var(--fg);
   pointer-events: none;
+}
+
+:root[data-theme="dark"] .wordmark {
+  color: #fff;
 }
 
 .sr {
