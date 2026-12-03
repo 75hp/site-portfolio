@@ -130,8 +130,30 @@ button {
   margin: 20px 0;
 }
 
-pre.banner {
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 16px 24px;
   margin: 18px 0 6px;
+}
+
+.hero .banner {
+  flex: 1 1 420px;
+  min-width: 0;
+}
+
+.pfp {
+  flex: none;
+  display: block;
+  width: 176px;
+  height: 176px;
+  object-fit: cover;
+  border: 1px solid var(--fg);
+}
+
+pre.banner {
+  margin: 0;
   font: clamp(7px, 2.7vw, 15px)/1.08 var(--mono);
   overflow: hidden;
 }
@@ -255,6 +277,11 @@ footer .rule {
 
   .top nav {
     gap: 2px 8px;
+  }
+
+  .pfp {
+    width: 140px;
+    height: 140px;
   }
 }
 
