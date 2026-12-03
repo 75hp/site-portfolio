@@ -52,8 +52,7 @@
       hop3:'<b>2025 - 2026</b><small>Bachelor Cybersécurité, 1<sup>re</sup> année, Epita.</small>',
       hop4:'<b>aujourd’hui</b><small>BUT Réseaux et Télécommunications, IUT de Vitry (UPEC).</small>',
       sec_contact:'contact',
-      contact_cv:'cv en pdf',
-      footer_made:'fait main en html + css'
+      contact_cv:'cv en pdf'
     },
     en:{
       title:'Nathan Canella - Networks, systems and cybersecurity',
@@ -94,8 +93,7 @@
       hop3:'<b>2025 - 2026</b><small>Cybersecurity Bachelor, 1<sup>st</sup> year, Epita.</small>',
       hop4:'<b>today</b><small>BUT Networks and Telecommunications, IUT de Vitry (UPEC).</small>',
       sec_contact:'contact',
-      contact_cv:'cv (pdf)',
-      footer_made:'handmade in html + css'
+      contact_cv:'cv (pdf)'
     }
   };
 
@@ -179,8 +177,4 @@
     var j=pos[p%pos.length];
     net.textContent=base.slice(0,j)+'●'+base.slice(j+1);p++;
   },110);
-
-  // 3. petit spinner en bas de page
-  var sp=document.getElementById('spin'),f='|/-\\',s=0;
-  setInterval(function(){sp.textContent=f.charAt(s++%4)},140);
 })();
