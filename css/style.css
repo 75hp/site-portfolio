@@ -1,0 +1,51 @@
+@charset "UTF-8";
+:root{--bg:#fff;--fg:#111;--mid:#666;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Courier New",monospace}
+:root[data-theme="dark"]{--bg:#0b0b0b;--fg:#f2f2f2;--mid:#9a9a9a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scrollbar-gutter:stable}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.65 var(--mono)}
+a{color:var(--fg);text-decoration:underline;text-underline-offset:3px}
+a:hover,a:focus-visible,button:hover,button:focus-visible{background:var(--fg);color:var(--bg);outline:none}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 48px}
+.top{display:flex;flex-direction:column;gap:6px;color:var(--mid)}
+.topbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px}
+.top nav{display:flex;flex-wrap:wrap;gap:2px 10px}
+.top nav a{text-decoration:none;color:var(--fg)}
+.top .controls{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px}
+.top .controls button{white-space:nowrap;text-align:center}
+#lang{min-width:6ch}
+#mode{min-width:15ch}
+button{font:inherit;color:var(--fg);background:none;border:0;padding:0;cursor:pointer}
+.rule{overflow:hidden;white-space:nowrap;color:var(--mid);margin:10px 0}
+.rule::after{content:"════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════════"}
+pre.banner{margin:18px 0 6px;font:clamp(7px,2.7vw,15px)/1.08 var(--mono);overflow:hidden}
+pre.banner .ln{display:block;white-space:pre}
+.sr{position:absolute;left:-9999px}
+.prompt{color:var(--mid)}
+.tag{margin:6px 0 20px;min-height:1.65em;font-size:16px}
+.btns{display:flex;flex-wrap:wrap;gap:6px 18px}
+h2{display:flex;margin:36px 0 10px;font:inherit;font-weight:700;white-space:nowrap}
+h2[id]{scroll-margin-top:16px}
+h2::before{content:"┌─[ ";white-space:pre}
+h2::after{content:" ]────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────";white-space:pre;overflow:hidden;flex:1;font-weight:400;color:var(--mid)}
+p{margin:0 0 10px;max-width:68ch}
+.net{margin:14px 0 4px;white-space:pre;overflow-x:auto;color:var(--fg)}
+.tree{list-style:none;margin:0;padding:0}
+.tree li{display:flex}
+.tree li::before{white-space:pre;flex:none;color:var(--mid);content:"├── "}
+.tree li:last-child::before{content:"└── "}
+.tree.hops li::before{content:"●── "}
+.tree.hops li:last-child::before{content:"▶── "}
+.tree li>div{padding-bottom:8px;min-width:0;overflow-wrap:break-word}
+.tree li:last-child>div{padding-bottom:0}
+.tree small{display:block;color:var(--mid);font-size:inherit}
+.dir{color:var(--mid);margin:0 0 2px}
+footer{margin-top:44px;color:var(--mid);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer .rule{width:100%;margin:0}
+footer .rule::after{content:"└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────"}
+@media (max-width:480px){
+  .wrap{padding:16px 12px 40px}
+  h2{margin:28px 0 8px}
+  .top nav{gap:2px 8px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
