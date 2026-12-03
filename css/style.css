@@ -99,7 +99,29 @@ button:focus-visible {
 }
 
 #mode {
-  min-width: 15ch;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+}
+
+#mode svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+}
+
+#mode .icon-sun {
+  display: none;
+}
+
+:root[data-theme="dark"] #mode .icon-sun {
+  display: block;
+}
+
+:root[data-theme="dark"] #mode .icon-moon {
+  display: none;
 }
 
 button {

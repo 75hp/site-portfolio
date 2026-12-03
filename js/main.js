@@ -28,8 +28,8 @@
       nav_background: '[parcours]',
       nav_contact: '[contact]',
       lang_btn: '[ EN ]',
-      theme_dark: '[ mode sombre ]',
-      theme_light: '[ mode clair ]',
+      theme_dark: 'Activer le mode sombre',
+      theme_light: 'Activer le mode clair',
       cv_download: '[ ↓ télécharger mon cv ]',
       tag: 'Étudiant en réseaux, télécommunications et cybersécurité.',
       sec_about: 'à propos',
@@ -68,8 +68,8 @@
       nav_background: '[background]',
       nav_contact: '[contact]',
       lang_btn: '[ FR ]',
-      theme_dark: '[ dark mode ]',
-      theme_light: '[ light mode ]',
+      theme_dark: 'Switch to dark mode',
+      theme_light: 'Switch to light mode',
       cv_download: '[ ↓ download my cv ]',
       tag: 'Student in networks, telecommunications and cybersecurity.',
       sec_about: 'about',
@@ -121,8 +121,9 @@
   function applyTheme(value) {
     theme = value;
     root.setAttribute('data-theme', value);
-    modeBtn.textContent = value === 'dark' ? i18n[lang].theme_light : i18n[lang].theme_dark;
-    modeBtn.setAttribute('aria-pressed', value === 'dark');
+    var actionLabel = value === 'dark' ? i18n[lang].theme_light : i18n[lang].theme_dark;
+    modeBtn.setAttribute('aria-label', actionLabel);
+    modeBtn.title = actionLabel;
   }
 
   var typeToken = 0;
