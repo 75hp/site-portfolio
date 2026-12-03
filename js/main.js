@@ -229,35 +229,7 @@
     });
   }
 
-  var lines = document.querySelectorAll('.banner .ln');
-  lines.forEach(function (line) {
-    line.style.visibility = 'hidden';
-  });
-
-  var token = ++typeToken;
-  tag.textContent = '';
-  tag.setAttribute('data-text', i18n[lang].tag);
-  tag.setAttribute('aria-label', i18n[lang].tag);
-
-  lines.forEach(function (line, index) {
-    setTimeout(function () {
-      line.style.visibility = 'visible';
-    }, index * 85);
-  });
-
-  setTimeout(function () {
-    if (token !== typeToken) return;
-
-    var text = i18n[lang].tag;
-    var i = 0;
-    (function step() {
-      if (token !== typeToken) return;
-      if (i < text.length) {
-        tag.textContent = text.slice(0, ++i);
-        setTimeout(step, 28);
-      }
-    })();
-  }, lines.length * 85 + 200);
+  renderTag(i18n[lang].tag, true);
 
   var net = document.getElementById('net');
   var base = net.textContent;
