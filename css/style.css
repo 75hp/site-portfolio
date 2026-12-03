@@ -11,7 +11,7 @@ a:hover,a:focus-visible,button:hover,button:focus-visible{background:var(--fg);c
 .top{display:flex;flex-direction:column;gap:6px;color:var(--mid)}
 .topbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px}
 .top nav{display:flex;flex-wrap:wrap;gap:2px 10px}
-.top nav a{text-decoration:none;color:var(--fg)}
+.top nav a{text-decoration:none}
 .top .controls{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px}
 .top .controls button{white-space:nowrap;text-align:center}
 #lang{min-width:6ch}
