@@ -42,7 +42,9 @@ body::before {
     linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
   background-size: 80px 80px;
   transform: translate3d(var(--grid-x, 0px), var(--grid-y, 0px), 0);
-  transition: transform .12s ease-out;
+  filter: blur(var(--grid-blur, 0px));
+  transition: transform .12s ease-out, filter .25s ease;
+  will-change: transform, filter;
 }
 
 html.theme-anim,
