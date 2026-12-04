@@ -135,11 +135,6 @@ button:focus-visible {
   height: 22px;
 }
 
-#mode:hover,
-#mode:focus-visible {
-  transform: scale(1.12) rotate(-12deg);
-}
-
 #mode svg {
   display: block;
   width: 18px;
