@@ -58,6 +58,7 @@ a {
   color: var(--fg);
   text-decoration: underline;
   text-underline-offset: 3px;
+  transition: background-color .15s ease, color .15s ease, transform .15s ease;
 }
 
 a:hover,
@@ -100,6 +101,13 @@ button:focus-visible {
 
 .top nav a {
   text-decoration: none;
+  display: inline-block;
+  padding: 1px 4px;
+}
+
+.top nav a:hover,
+.top nav a:focus-visible {
+  transform: translateY(-1px);
 }
 
 .top .controls {
@@ -116,6 +124,7 @@ button:focus-visible {
 
 #lang {
   min-width: 6ch;
+  padding: 1px 4px;
 }
 
 #mode {
@@ -124,6 +133,11 @@ button:focus-visible {
   justify-content: center;
   width: 22px;
   height: 22px;
+}
+
+#mode:hover,
+#mode:focus-visible {
+  transform: scale(1.12) rotate(-12deg);
 }
 
 #mode svg {
@@ -151,6 +165,16 @@ button {
   border: 0;
   padding: 0;
   cursor: pointer;
+  transition: background-color .15s ease, color .15s ease, transform .15s ease;
+}
+
+button:hover,
+button:focus-visible {
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
 }
 
 .rule {
@@ -240,6 +264,16 @@ button {
   display: flex;
   flex-wrap: wrap;
   gap: 6px 18px;
+}
+
+.btns a {
+  display: inline-block;
+  padding: 2px 4px;
+}
+
+.btns a:hover,
+.btns a:focus-visible {
+  transform: translateY(-1px);
 }
 
 h2 {
