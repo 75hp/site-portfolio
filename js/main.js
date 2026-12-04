@@ -102,7 +102,7 @@
     }
   };
 
-  var lang = 'fr';
+  var lang = 'en';
   try {
     var savedLang = localStorage.getItem('lang');
     if (savedLang === 'fr' || savedLang === 'en') {
@@ -154,7 +154,7 @@
     root.setAttribute('lang', code);
     document.title = i18n[code].title;
     langBtn.textContent = i18n[code].lang_btn;
-    langBtn.setAttribute('aria-label', code === 'fr' ? 'Switch to English' : 'Passer en français');
+    langBtn.setAttribute('aria-label', code === 'fr' ? 'Switch to English' : 'Switch to French');
 
     var textNodes = document.querySelectorAll('[data-i18n]');
     for (var i = 0; i < textNodes.length; i++) {

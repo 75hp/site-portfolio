@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nathan Canella</title>
-  <meta name="description" content="Portfolio de Nathan Canella, étudiant en réseaux, systèmes et cybersécurité.">
+  <meta name="description" content="Portfolio of Nathan Canella, a student in networks, systems and cybersecurity.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=24">
+  <link rel="stylesheet" href="css/style.css?v=25">
 </head>
 <body>
   <div class="wrap">
@@ -15,8 +15,8 @@
       <div class="topbar">
         <span>nathan@portfolio:~$</span>
         <div class="controls">
-          <button id="lang" type="button" aria-label="Switch to English">[ EN ]</button>
-          <button id="mode" type="button" aria-label="Activer le mode sombre">
+          <button id="lang" type="button" aria-label="Switch to French">[ FR ]</button>
+          <button id="mode" type="button" aria-label="Switch to dark mode">
             <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="12" r="4"></circle>
               <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
@@ -28,10 +28,10 @@
         </div>
       </div>
       <nav>
-        <a href="#apropos" data-i18n="nav_about">[à propos]</a>
-        <a href="#projets" data-i18n="nav_projects">[projets]</a>
-        <a href="#competences" data-i18n="nav_skills">[compétences]</a>
-        <a href="#parcours" data-i18n="nav_background">[parcours]</a>
+        <a href="#apropos" data-i18n="nav_about">[about]</a>
+        <a href="#projets" data-i18n="nav_projects">[projects]</a>
+        <a href="#competences" data-i18n="nav_skills">[skills]</a>
+        <a href="#parcours" data-i18n="nav_background">[background]</a>
         <a href="#contact" data-i18n="nav_contact">[contact]</a>
       </nav>
     </div>
@@ -75,48 +75,48 @@
           </svg>
         </h1>
         <div class="pfp">
-          <img src="assets/pfp/ghostrider.jpeg" alt="Portrait de Nathan Canella" width="176" height="176">
+          <img src="assets/pfp/ghostrider.jpeg" alt="Portrait of Nathan Canella" width="176" height="176">
         </div>
       </div>
-      <p class="tag" id="tag" data-text="Étudiant en réseaux, télécommunications et cybersécurité.">Étudiant en réseaux, télécommunications et cybersécurité.</p>
+      <p class="tag" id="tag" data-text="Student in networks, telecommunications and cybersecurity.">Student in networks, telecommunications and cybersecurity.</p>
       <div class="btns">
-        <a href="assets/cv/CV-Nathan-Canella.pdf" download="CV-Nathan-Canella.pdf" data-i18n="cv_download">[ ↓ télécharger mon cv ]</a>
+        <a href="assets/cv/CV-Nathan-Canella.pdf" download="CV-Nathan-Canella.pdf" data-i18n="cv_download">[ ↓ download my cv ]</a>
       </div>
     </header>
 
     <main>
-      <h2 id="apropos" data-i18n="sec_about">à propos</h2>
-      <p data-i18n="about_p">Passionné d’informatique, je construis un parcours dans les métiers du numérique, entre réseaux et cybersécurité. J’aime comprendre comment les choses fonctionnent, les monter moi-même sur mon matériel, puis les mettre à l’épreuve en CTF. Je suis étudiant en BUT Réseaux et Télécommunications à l’IUT de Vitry (UPEC).</p>
+      <h2 id="apropos" data-i18n="sec_about">about</h2>
+      <p data-i18n="about_p">Passionate about computing, I’m building a path in the digital professions, between networks and cybersecurity. I like understanding how things work, building them myself on my own hardware, then putting them to the test in CTFs. I’m studying Networks and Telecommunications at the IUT de Vitry (UPEC).</p>
       <div class="net" id="net" aria-hidden="true">[ PC ]─────[ SW ]─────[ R1 ]─────( internet )</div>
 
       <div class="rule rule-section"></div>
 
-      <h2 id="projets" data-i18n="sec_projects">projets</h2>
-      <p class="dir" data-i18n="dir_projects">projets/</p>
+      <h2 id="projets" data-i18n="sec_projects">projects</h2>
+      <p class="dir" data-i18n="dir_projects">projects/</p>
       <ul class="tree">
-        <li><div><b data-i18n="proj1_t">Serveurs de messagerie et de vidéo</b><small data-i18n="proj1_d">Mise en place d’un serveur de messagerie et d’un serveur vidéo sur un Raspberry Pi 5.</small></div></li>
-        <li><div><b data-i18n="proj2_t">Chiffrement de Vigenère</b><small data-i18n="proj2_d">Création d’un outil de chiffrement basé sur le chiffre de Vigenère.</small></div></li>
-        <li><div><b data-i18n="proj3_t">Sensibilisation aux risques cyber</b><small data-i18n="proj3_d">Mise en place d’une campagne de sensibilisation aux risques liés à la cybersécurité.</small></div></li>
-        <li><div><b data-i18n="proj4_t">CTF « Passe ton hack d’abord »</b><small data-i18n-html="proj4_d">Concours organisé par le ComCyber : 14<sup>e</sup> sur 1 000 équipes en 2024, 6<sup>e</sup> sur 1 100 en 2025.</small></div></li>
+        <li><div><b data-i18n="proj1_t">Mail and video servers</b><small data-i18n="proj1_d">Setting up a mail server and a video server on a Raspberry Pi 5.</small></div></li>
+        <li><div><b data-i18n="proj2_t">Vigenère cipher</b><small data-i18n="proj2_d">Building an encryption tool based on the Vigenère cipher.</small></div></li>
+        <li><div><b data-i18n="proj3_t">Cybersecurity awareness</b><small data-i18n="proj3_d">Running an awareness campaign on cybersecurity risks.</small></div></li>
+        <li><div><b data-i18n="proj4_t">CTF “Passe ton hack d’abord”</b><small data-i18n-html="proj4_d">Contest organised by ComCyber: 14<sup>th</sup> out of 1,000 teams in 2024, 6<sup>th</sup> out of 1,100 in 2025.</small></div></li>
       </ul>
 
-      <h2 id="competences" data-i18n="sec_skills">compétences</h2>
-      <p class="dir" data-i18n="dir_skills">competences/</p>
+      <h2 id="competences" data-i18n="sec_skills">skills</h2>
+      <p class="dir" data-i18n="dir_skills">skills/</p>
       <ul class="tree">
-        <li><div data-i18n-html="skill1"><b>programmation</b> : Python, C, JavaScript, Bash</div></li>
-        <li><div data-i18n-html="skill2"><b>systèmes</b> : Linux (Debian, Kali, Arch, Fedora, Ubuntu)</div></li>
-        <li><div data-i18n-html="skill3"><b>réseaux</b> : TCP/IP, DHCP, DNS, SNAT, DNAT, GNS3</div></li>
-        <li><div data-i18n-html="skill4"><b>cybersécurité</b> : Nmap, Wireshark, Exploit-DB, OSINT, hygiène numérique</div></li>
-        <li><div data-i18n-html="skill5"><b>données</b> : bases de données (DbVisualizer)</div></li>
-        <li><div data-i18n-html="skill6"><b>langues</b> : anglais C1, russe (bases)</div></li>
+        <li><div data-i18n-html="skill1"><b>programming</b>: Python, C, JavaScript, Bash</div></li>
+        <li><div data-i18n-html="skill2"><b>systems</b>: Linux (Debian, Kali, Arch, Fedora, Ubuntu)</div></li>
+        <li><div data-i18n-html="skill3"><b>networks</b>: TCP/IP, DHCP, DNS, SNAT, DNAT, GNS3</div></li>
+        <li><div data-i18n-html="skill4"><b>cybersecurity</b>: Nmap, Wireshark, Exploit-DB, OSINT, digital hygiene</div></li>
+        <li><div data-i18n-html="skill5"><b>data</b>: databases (DbVisualizer)</div></li>
+        <li><div data-i18n-html="skill6"><b>languages</b>: English C1, Russian (basics)</div></li>
       </ul>
 
-      <h2 id="parcours" data-i18n="sec_background">parcours</h2>
+      <h2 id="parcours" data-i18n="sec_background">background</h2>
       <ul class="tree hops">
-        <li><div data-i18n-html="hop1"><b>2024</b><small>CTF « Passe ton hack d’abord » : 14<sup>e</sup> sur 1 000 équipes.</small></div></li>
-        <li><div data-i18n-html="hop2"><b>2025</b><small>Même CTF : 6<sup>e</sup> sur 1 100 équipes. Baccalauréat général, mention assez bien (spécialités NSI et LLCE, option mathématiques complémentaires).</small></div></li>
-        <li><div data-i18n-html="hop3"><b>2025 - 2026</b><small>Bachelor Cybersécurité, 1<sup>re</sup> année, Epita.</small></div></li>
-        <li><div data-i18n-html="hop4"><b>aujourd’hui</b><small>BUT Réseaux et Télécommunications, IUT de Vitry (UPEC).</small></div></li>
+        <li><div data-i18n-html="hop1"><b>2024</b><small>CTF “Passe ton hack d’abord”: 14<sup>th</sup> out of 1,000 teams.</small></div></li>
+        <li><div data-i18n-html="hop2"><b>2025</b><small>Same CTF: 6<sup>th</sup> out of 1,100 teams. French baccalaureate, with honours (NSI and LLCE specialities, additional maths option).</small></div></li>
+        <li><div data-i18n-html="hop3"><b>2025 - 2026</b><small>Cybersecurity Bachelor, 1<sup>st</sup> year, Epita.</small></div></li>
+        <li><div data-i18n-html="hop4"><b>today</b><small>BUT Networks and Telecommunications, IUT de Vitry (UPEC).</small></div></li>
       </ul>
 
       <h2 id="contact" data-i18n="sec_contact">contact</h2>
@@ -124,7 +124,7 @@
         <a href="mailto:nathancanella19@gmail.com">nathancanella19@gmail.com</a><br>
         <a href="https://www.linkedin.com/in/nathan-canella/" target="_blank" rel="noopener">linkedin</a> ·
         <a href="https://github.com/75hp" target="_blank" rel="noopener">github</a> ·
-        <a href="assets/cv/CV-Nathan-Canella.pdf" download="CV-Nathan-Canella.pdf" data-i18n="contact_cv">cv en pdf</a>
+        <a href="assets/cv/CV-Nathan-Canella.pdf" download="CV-Nathan-Canella.pdf" data-i18n="contact_cv">cv (pdf)</a>
       </p>
     </main>
 
