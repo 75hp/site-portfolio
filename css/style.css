@@ -271,6 +271,12 @@ button:active {
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  text-decoration: none;
+}
+
+.btns .cv-link:hover,
+.btns .cv-link:focus-visible {
+  text-decoration: none;
 }
 
 .icon-dl {
