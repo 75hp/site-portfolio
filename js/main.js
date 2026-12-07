@@ -57,7 +57,7 @@
       hop2: '<b>2025</b><small>CTF « Passe ton hack d’abord » : 6<sup>e</sup> sur 1 100 équipes.</small>',
       hop3: '<b>2025</b><small>Baccalauréat général, mention assez bien, obtenu au lycée Marie Curie de Sceaux (spécialités NSI et LLCE, option mathématiques complémentaires).</small>',
       hop4: '<b>2025 - 2026</b><small>Bachelor Cybersécurité, 1<sup>re</sup> année, Epita.</small>',
-      hop5: '<b>aujourd’hui</b><small>BUT Réseaux et Télécommunications, IUT de Vitry (UPEC).</small>',
+      hop5: '<b>2026 - 2029</b><small>BUT Réseaux et Télécommunications, IUT de Vitry (UPEC).</small>',
       sec_contact: 'contact',
       contact_cv: 'cv en pdf'
     },
@@ -98,7 +98,7 @@
       hop2: '<b>2025</b><small>CTF “Passe ton hack d’abord”: 6<sup>th</sup> out of 1,100 teams.</small>',
       hop3: '<b>2025</b><small>French baccalaureate with honours, Lycée Marie Curie de Sceaux (NSI and LLCE specialities, additional maths option).</small>',
       hop4: '<b>2025 - 2026</b><small>Cybersecurity Bachelor, 1<sup>st</sup> year, Epita.</small>',
-      hop5: '<b>today</b><small>BUT Networks and Telecommunications, IUT de Vitry (UPEC).</small>',
+      hop5: '<b>2026 - 2029</b><small>BUT Networks and Telecommunications, IUT de Vitry (UPEC).</small>',
       sec_contact: 'contact',
       contact_cv: 'cv (pdf)'
     }
