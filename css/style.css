@@ -261,22 +261,23 @@ button:active {
   gap: 6px 18px;
 }
 
+.btns a,
+.btns a:hover,
+.btns a:focus-visible,
+.btns a:visited,
+.btns a:active {
+  text-decoration: none;
+}
+
 .btns a {
   display: inline-block;
   padding: 2px 4px;
-  text-decoration: none;
 }
 
 .btns .cv-link {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  text-decoration: none;
-}
-
-.btns .cv-link:hover,
-.btns .cv-link:focus-visible {
-  text-decoration: none;
 }
 
 .icon-dl {
