@@ -54,9 +54,10 @@
       skill6: '<b>langues</b> : anglais C1, russe (bases)',
       sec_background: 'parcours',
       hop1: '<b>2024</b><small>CTF « Passe ton hack d’abord » : 14<sup>e</sup> sur 1 000 équipes.</small>',
-      hop2: '<b>2025</b><small>Même CTF : 6<sup>e</sup> sur 1 100 équipes. Baccalauréat général, mention assez bien, obtenu au lycée Marie Curie de Sceaux (spécialités NSI et LLCE, option mathématiques complémentaires).</small>',
-      hop3: '<b>2025 - 2026</b><small>Bachelor Cybersécurité, 1<sup>re</sup> année, Epita.</small>',
-      hop4: '<b>aujourd’hui</b><small>BUT Réseaux et Télécommunications, IUT de Vitry (UPEC).</small>',
+      hop2: '<b>2025</b><small>CTF « Passe ton hack d’abord » : 6<sup>e</sup> sur 1 100 équipes.</small>',
+      hop3: '<b>2025</b><small>Baccalauréat général, mention assez bien, obtenu au lycée Marie Curie de Sceaux (spécialités NSI et LLCE, option mathématiques complémentaires).</small>',
+      hop4: '<b>2025 - 2026</b><small>Bachelor Cybersécurité, 1<sup>re</sup> année, Epita.</small>',
+      hop5: '<b>aujourd’hui</b><small>BUT Réseaux et Télécommunications, IUT de Vitry (UPEC).</small>',
       sec_contact: 'contact',
       contact_cv: 'cv en pdf'
     },
@@ -94,9 +95,10 @@
       skill6: '<b>languages</b>: English C1, Russian (basics)',
       sec_background: 'background',
       hop1: '<b>2024</b><small>CTF “Passe ton hack d’abord”: 14<sup>th</sup> out of 1,000 teams.</small>',
-      hop2: '<b>2025</b><small>Same CTF: 6<sup>th</sup> out of 1,100 teams. French baccalaureate with honours, Lycée Marie Curie de Sceaux (NSI and LLCE specialities, additional maths option).</small>',
-      hop3: '<b>2025 - 2026</b><small>Cybersecurity Bachelor, 1<sup>st</sup> year, Epita.</small>',
-      hop4: '<b>today</b><small>BUT Networks and Telecommunications, IUT de Vitry (UPEC).</small>',
+      hop2: '<b>2025</b><small>CTF “Passe ton hack d’abord”: 6<sup>th</sup> out of 1,100 teams.</small>',
+      hop3: '<b>2025</b><small>French baccalaureate with honours, Lycée Marie Curie de Sceaux (NSI and LLCE specialities, additional maths option).</small>',
+      hop4: '<b>2025 - 2026</b><small>Cybersecurity Bachelor, 1<sup>st</sup> year, Epita.</small>',
+      hop5: '<b>today</b><small>BUT Networks and Telecommunications, IUT de Vitry (UPEC).</small>',
       sec_contact: 'contact',
       contact_cv: 'cv (pdf)'
     }
