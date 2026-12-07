@@ -266,6 +266,19 @@ button:active {
   padding: 2px 4px;
 }
 
+.btns .cv-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.icon-dl {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+
 .btns a:hover,
 .btns a:focus-visible {
   transform: translateY(-1px);
