@@ -274,8 +274,8 @@ button:active {
 
 .icon-dl {
   display: block;
-  width: 18px;
-  height: 18px;
+  width: 1em;
+  height: 1em;
   flex: none;
 }
 
