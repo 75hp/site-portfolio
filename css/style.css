@@ -264,6 +264,7 @@ button:active {
 .btns a {
   display: inline-block;
   padding: 2px 4px;
+  text-decoration: none;
 }
 
 .btns .cv-link {
