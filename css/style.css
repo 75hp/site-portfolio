@@ -110,6 +110,10 @@ button:focus-visible {
   transform: translateY(-1px);
 }
 
+.top nav .nav-ext {
+  margin-left: auto;
+}
+
 .top .controls {
   display: flex;
   flex-wrap: wrap;
